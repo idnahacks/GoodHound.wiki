@@ -1,4 +1,4 @@
 - [About](Home.md)
-- [Quickstart](quickstart.md)
-- [Installation](Installation.md)
-- [BloodHound 4.1 Patch](bloodhound41.md)
+- [Quickstart](quickstart)
+- [Installation](Installation)
+- [BloodHound 4.1 Patch](Bloodhound41)
