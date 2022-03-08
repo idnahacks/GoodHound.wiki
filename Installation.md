@@ -1,5 +1,3 @@
-# Installation
-
 ## Pre-requisites
 - Python and pip already installed.
     - This has been tested with Python version 3.9 and 3.10. Earlier versions may also work. Feel free to try and log an issue letting me know if it worked or not.

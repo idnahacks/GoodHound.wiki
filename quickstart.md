@@ -1,4 +1,3 @@
-# Quickstart
 To get up and running quickly with default options:
 
 ## Pre-requisites

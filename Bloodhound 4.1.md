@@ -1,4 +1,3 @@
-# BloodHound 4.1
 With the latest release of Bloodhound 4.1 there is a [minor bug](https://github.com/BloodHoundAD/BloodHound/issues/505) where nodes that do not have the highvalue attribute set to true do not end up with the attribute at all.  
 This causes an issue with GoodHound as it uses this parameter to ascertain paths from non-highvalue nodes to highvalue nodes.
 
