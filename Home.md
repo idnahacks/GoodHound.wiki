@@ -20,6 +20,6 @@ I wanted a way to programmatically find attack paths, and to display these in a 
 
 I also wanted to be able to extract some summary management information, in order to be able to log these over time. This could help to demonstrate to management improvements over time using __charts__.  
 
-Finally I wanted a way to plumb the paths found back into Bloodhound to be presented with the all to familiar and easy to read attack path __graph__ that Bloodhound has always done so well.  
+Finally I wanted a way to plumb the paths found back into Bloodhound to be presented with the familiar and easy to read attack path __graph__ that Bloodhound has always done so well.  
 
 This is a working project, and my first ever attempt at a real tool. I'm grateful for any feedback you may have, whether that's bugs, issues, feature requests or general usage questions. Just log an issue and I'll do my best to accomodate.
