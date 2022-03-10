@@ -35,9 +35,9 @@ match (c:Computer {name:'DBSERVER01@YOURDOMAIN.LOCAL'}) set c.highvalue=TRUE
 The schema can contain multiple queries, each on a separate line. 
 
 ## SQLite Database
-By default Goodhound stores all attack paths in a SQLite database called goodhound.db stored in the current working directory. This gives the opportunity to query attack paths over time.  
+By default GoodHound stores all attack paths in a SQLite database called goodhound.db stored in the current working directory. This gives the opportunity to query attack paths over time.  
 --db-skip will skip logging anything to a local database  
---sql-path can be used to point Goodhound to a SQLite db file. The db file will be created in the set location if it does not already exist.
+--sql-path can be used to point GoodHound to a directory containing the goodhound.db file. The db file will be created in the set location if it does not already exist.
 
 ## Bloodhound 4.1 Patch
 With the latest release of Bloodhound 4.1 there is a [minor bug](https://github.com/BloodHoundAD/BloodHound/issues/505) where nodes that do not have the highvalue attribute set to true do not end up with the attribute at all.  
