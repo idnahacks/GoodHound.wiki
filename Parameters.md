@@ -37,7 +37,7 @@ The schema can contain multiple queries, each on a separate line.
 ## SQLite Database
 By default GoodHound stores all attack paths in a SQLite database called goodhound.db stored in the current working directory. This gives the opportunity to query attack paths over time.  
 --db-skip will skip logging anything to a local database  
---sql-path can be used to point GoodHound to a directory containing the goodhound.db file. The db file will be created in the set location if it does not already exist.
+--sql-path can be used to point GoodHound to the location of the database file. If a directory is provided a database named goodhound.db will be created in that directory. If an existing db file is provided this db will be updated with any new findings.
 
 ## Bloodhound 4.1 Patch
 With the latest release of Bloodhound 4.1 there is a [minor bug](https://github.com/BloodHoundAD/BloodHound/issues/505) where nodes that do not have the highvalue attribute set to true do not end up with the attribute at all.  
