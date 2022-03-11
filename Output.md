@@ -1,4 +1,4 @@
-Default output is to generate 3 csv files as follows:
+Default output is to generate a html report and 3 csv files as follows:
 ## Summary Report
 The Summary report contains some high level information regarding the number of paths found, the number of enabled non-admin users that are exposed to an attack path, and the number of paths that have been seen before based on the entries in the GoodHound local database.  
 
@@ -13,3 +13,4 @@ Each path is then displayed showing the starting group, the number of non-admin 
 
 ## Weakest Links Report
 The weakest links report is a way to potentially find links of attack paths that repeatedly show up in the dataset. For each weak link shown the report will also tell you how many of the total attack paths that was seen in.
+**NOTE: In order to use the Bloodhound query that is created with the weakest link report you will need the APOC library neo4j plugin installed. Installation details to follow.**
