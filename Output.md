@@ -8,7 +8,7 @@ Weakest links will highlight links that might help to close down the number of p
 
 ## Busiest Paths Report
 The output shows a total number of unique users that have a path to a HighValue target.  
-It then breaks this down to individual paths, ordered by the risk score.  
+It then breaks this down to individual paths, ordered by the [risk score](https://github.com/idnahacks/GoodHound/wiki/Risk-Score).  
 Each path is then displayed showing the starting group, the number of non-admin users within that path, the number of hops, the risk score, a text version of the path and also a Cypher query. This cypher query can be directly copied into the Raw Query bar in Bloodhound for a visual representation of the attack path. 
 
 ## Weakest Links Report
